@@ -1,0 +1,92 @@
+
+*{
+   margin: 0%;
+   padding: 0%;
+}
+
+
+.main{
+    width: 100%;
+    background-color: black;
+    display: flex;
+
+}
+
+#logo{
+    margin-left: 20%;
+     width: 40%;
+  
+}
+
+ nav ul{
+
+     display: flex;
+     gap: 5px;
+     list-style: none;
+     margin-top: 17%;
+
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    
+}
+
+a{
+
+    width: 40px;
+    text-decoration: none;
+    color: white;
+    gap: 10px;
+    padding-left: 50px;
+   
+}
+
+.button{
+
+    display: flex;
+    margin-top: 1%;
+    margin-bottom: 1%;
+    gap: 10px;
+    border-radius: 50px ;
+   margin-left: 40px;
+   
+}
+
+button{
+
+    border-radius: 30px;
+    width: 130px;
+    height: 50px;
+    cursor: pointer;
+    margin-top: 7%;
+    
+}
+
+
+#one{
+    background-color: black;
+    border: 1px solid white;
+    color: white;
+}
+
+#two{
+    
+    background-color: rgb(179, 10, 10);
+    border-radius: 25px;
+     border: 1px solid white;
+    color: white;
+    text-decoration: none;
+}
+
+i{
+    border-radius:50px ;
+   
+}
+
+.rotate-270 fa{
+    background-color: white;
+    border-radius: 50%;
+}
